@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: d0682516468a7e54ba65cf505388056d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - mixerGroup: {fileID: 24300002, guid: 6311b610717ea0446af7128755719e19, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
